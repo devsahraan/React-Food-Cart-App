@@ -1,0 +1,8 @@
+/* MainContainer.module.css */
+.checkout-container {
+    height: calc(100vh - 110px);
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    overflow: hidden; /* Keeps everything inside the rounded corners */
+}

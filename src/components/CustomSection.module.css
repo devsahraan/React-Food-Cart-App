@@ -1,0 +1,6 @@
+.customsection{
+    height: calc(100vh - 60px);
+    padding: 20px;
+    overflow-x: auto;
+    background-color: #F1F6F9;
+}

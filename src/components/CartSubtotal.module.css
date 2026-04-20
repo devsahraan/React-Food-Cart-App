@@ -1,0 +1,16 @@
+/* CartSubtotal.module.css */
+.cart-subtotal {
+    margin-top: auto; /* Pushes it to the bottom */
+    width: 100%;
+    padding: 20px 0;
+    height: 170px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.checkout-btn{
+    height: 50px !important;
+    font-size: 18px;
+    font-weight:500;
+}

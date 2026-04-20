@@ -1,0 +1,11 @@
+.cartempty {
+    flex: 1;            /* This tells the div to grow/shrink to fit available space */
+    overflow-y: auto;   /* Enables scrolling only in this section */
+    min-height: 0;      /* Critical fix for flexbox scroll issues */
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
